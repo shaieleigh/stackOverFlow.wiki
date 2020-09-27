@@ -1,6 +1,6 @@
 > ## **Schema** 
 ---
 
-![Schema Diagram](https://github.com/Nish-Arya/Instagram-clone/blob/master/images/schema.png)
+![Schema Diagram](https://github.com/shaieleigh/stackOverFlow/blob/master/images/schema.png)
 
 ---
