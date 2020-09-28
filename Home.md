@@ -1,1 +1,1 @@
-Welcome to the stackOverFlow wiki!
+# Welcome to the SnackOverflow wiki!
