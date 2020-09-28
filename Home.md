@@ -1,5 +1,5 @@
 # Welcome to the SnackOverflow wiki!
-   ### SnackOverflow is a clone of StackOverflow, an informational website that answers any questions you have about technology, grab a snack and ask a question. Both the snack and answer will be so delicious!
+   ### SnackOverflow is a clone of StackOverflow, an informational website that answers any questions you have about technology. So grab a snack and ask a question - both the snack and answer will be so delicious!
 
 ***
 
