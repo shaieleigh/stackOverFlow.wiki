@@ -3,3 +3,4 @@
 * **[Front-End Routes](https://github.com/shaieleigh/stackOverFlow/wiki/Frontend-Routes)**
 * **[Back-End Routes](https://github.com/shaieleigh/stackOverFlow/wiki/Back-End-Routes)** 
 * **[Wireframes](https://github.com/shaieleigh/stackOverFlow/wiki/Wireframes)**
+* **[Sample State](https://github.com/shaieleigh/stackOverFlow/wiki/Sample-State)**
