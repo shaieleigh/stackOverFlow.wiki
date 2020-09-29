@@ -1,6 +1,6 @@
 Snack Overflow, a Stack Overflow clone for the snacking epicureans
  
-# User Auth (2 days)
+# User Auth (2 days, actual: 1)
 ## Account sign up, log in, demo user
 * Users can will have the option to create an account or log in if an account already exists.
 * The option to sign in/up will be available through out the pages unless already logged in
